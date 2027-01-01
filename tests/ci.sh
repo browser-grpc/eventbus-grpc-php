@@ -1,7 +1,7 @@
-# Generated PHP package checks for v0.59.0
+# Generated PHP package checks for v0.60.0
 set -euo pipefail
 find lib tests -name '*.php' -print0 | xargs -0 -n 1 php -l
 composer validate --strict
-composer config repositories.runtime '{"type":"path","url":"runtime","options":{"versions":{"browser-grpc/grpc-dc":"0.59.0"}}}'
+composer config repositories.runtime '{"type":"path","url":"runtime","options":{"versions":{"browser-grpc/grpc-dc":"0.60.0"}}}'
 composer install --no-interaction --no-progress --no-plugins --no-scripts
 php tests/smoke.php
